@@ -1,65 +1,67 @@
-# 📚 Biblioteca "Los Galpones" 
+<div align="center">
 
-## Descripción de la Institución
+# Biblioteca Los Galpones — Sistema de control
 
-La **Biblioteca “Los Galpones”** es una biblioteca pública cuyo principal objetivo es ser un lugar de encuentro y participación para los amantes de la lectura. 
+Sistema de consola en lenguaje C para gestionar los usuarios, los libros y los préstamos de la Biblioteca Los Galpones, una biblioteca pública ubicada en el Centro de Arte Los Galpones, en Caracas.
 
-### Ubicación y Horario 🕒
+![C](https://img.shields.io/badge/Lenguaje_C-0D233A?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![Consola](https://img.shields.io/badge/Aplicación_de_consola-0D233A?style=for-the-badge&logo=windowsterminal&logoColor=white)
 
-- **Dirección:** Centro de Arte Los Galpones, 29-11 Transversal 8, Caracas 1071, Miranda.
-- **Horario de Atención:**
-  - Martes a Viernes: 11 AM - 7 PM
-  - Sábados: 11 AM - 4 PM
+</div>
 
-### Sistema de Control en Lenguaje C 💻
+## Acerca del proyecto
 
-El sistema de control de la Biblioteca "Los Galpones" está implementado en **lenguaje C** y cuenta con las siguientes características:
+La Biblioteca Los Galpones es un espacio de encuentro y participación para los lectores. Este programa propone un sistema de control para su funcionamiento diario: registrar a los usuarios y los libros, consultar ambos listados y llevar el registro de los préstamos y las devoluciones.
 
-- **Funciones Principales:**
-  - Registro de usuarios y libros. 📝
-  - Listado de usuarios y libros. 📖
-  - Sistema de préstamo y devolución de libros. 🔄
-  
-- **Estructuras de Datos:** Utiliza estructuras (`struct`) para gestionar información de usuarios y libros, incluyendo disponibilidad y estado de préstamo.
+Fue desarrollado como proyecto de la materia Lenguaje de Programación I, en el primer semestre de 2021.
 
-- **Manejo de Archivos:** Permite almacenar y recuperar información en archivos binarios. 💾
+## Funcionalidades
 
-### Pseudo-Código del Programa
+- Registro de usuarios y de libros.
+- Listado de los usuarios y de los libros registrados, con la disponibilidad de cada ejemplar.
+- Préstamo y devolución de libros, con actualización del estado de cada uno.
+- Almacenamiento de la información en archivos binarios, de modo que los datos se conservan entre sesiones.
 
-#### Menú de Opciones 📋
+## Menú del programa
 
-```plaintext
-Algoritmo Biblioteca_Los_Galpones
-    Escribir "Bienvenido a la Biblioteca Los Galpones";
-    Escribir "*** Opciones ***";
-    Escribir "    (U)suario - Registro";
-    Escribir "    (M)ostrar Registro de Usuarios";
-    Escribir "    (A)ctualizar Registro de Libros";
-    Escribir "    (L)istar Registro de Libros";
-    Escribir "    (P)restar Libro";
-    Escribir "    (R)ecibir Libro";
-    Escribir "    (F)in";
-FinAlgoritmo
+El sistema se maneja desde un menú en el que cada opción se elige con una letra:
+
+| Opción | Acción |
+|---|---|
+| `U` | Registrar un usuario |
+| `M` | Mostrar el registro de usuarios |
+| `A` | Actualizar el registro de libros |
+| `L` | Listar el registro de libros |
+| `P` | Prestar un libro |
+| `R` | Recibir un libro devuelto |
+| `F` | Finalizar el programa |
+
+## Tecnologías
+
+| Tecnología | Uso |
+|---|---|
+| Lenguaje C | Lógica del sistema y menú de consola |
+| Estructuras (`struct`) | Representación de usuarios y libros, incluida su disponibilidad y estado de préstamo |
+| Archivos binarios | Almacenamiento y recuperación de la información |
+
+## Estructura del proyecto
+
+```
+biblioteca_C/
+├── Proyecto Final - Lenguaje de Programacion.c   Código fuente del sistema
+├── clientes.dat                                  Registro de usuarios
+└── libros.dat                                    Registro de libros
 ```
 
-### Pantallas del Programa 🖥️
+## Sobre la biblioteca
 
-1. **Inicio del Programa:** Bienvenido a la Biblioteca Los Galpones.
-2. **Registro de Usuarios:** Opción (U)suario - Registro.
-3. **Listado de Usuarios:** Opción (M)ostrar Registro de Usuarios.
-4. **Registro de Libros:** Opción (A)ctualizar Registro de Libros.
-5. **Listado de Libros:** Opción (L)istar Registro de Libros.
-6. **Préstamo de Libros:** Opción (P)restar Libros.
-7. **Devolución de Libros:** Opción (R)ecibir Libros.
-   
-###
+| | |
+|---|---|
+| Dirección | Centro de Arte Los Galpones, 29-11 Transversal 8, Caracas 1071, Miranda |
+| Horario | Martes a viernes de 11:00 a. m. a 7:00 p. m. · Sábados de 11:00 a. m. a 4:00 p. m. |
 
----
+## Autor
 
-## 👤 Autor
+Desarrollado por **Sneider Araque**.
 
-Sneider Araque - 1er semestre 2021 (Lenguaje de Programación I)
-
----
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
