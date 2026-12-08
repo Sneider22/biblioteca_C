@@ -4,8 +4,8 @@
 
 Sistema de consola en lenguaje C para gestionar los usuarios, los libros y los préstamos de la Biblioteca Los Galpones, una biblioteca pública ubicada en el Centro de Arte Los Galpones, en Caracas.
 
-![C](https://img.shields.io/badge/Lenguaje_C-0D233A?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![Consola](https://img.shields.io/badge/Aplicación_de_consola-0D233A?style=for-the-badge&logo=windowsterminal&logoColor=white)
+![C](docs/badges/lenguaje-c.svg)
+![Consola](docs/badges/aplicacion-de-consola.svg)
 
 </div>
 
@@ -64,4 +64,4 @@ biblioteca_C/
 
 Desarrollado por **Sneider Araque**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
